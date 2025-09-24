@@ -1,0 +1,99 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Wed Sep 24 15:19:28 2025
+| Host         : AKSHAY running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file gemm_control_sets_placed.rpt
+| Design       : gemm
+| Device       : xc7s50
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    21 |
+|    Minimum number of control sets                        |    21 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    53 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    21 |
+| >= 0 to < 4        |     3 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     8 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     8 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              73 |           38 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |              87 |           33 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             155 |           41 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------+---------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |          Enable Signal          |         Set/Reset Signal        | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+---------------------------------+---------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | idli_i_1_n_0                    |                                 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | finish0_out                     |                                 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | tx1_out                         |                                 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | write_data[7]_i_2_n_0           | write_data[7]_i_1_n_0           |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | im_buffer0[-1111111104]_i_2_n_0 | im_buffer0[-1111111104]_i_1_n_0 |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | g[7]_i_2_n_0                    | g[7]_i_1_n_0                    |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | i[7]_i_2_n_0                    | i[7]_i_1_n_0                    |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | h[7]_i_2_n_0                    | h[7]_i_1_n_0                    |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | im_buffer[-1111111104]_i_2_n_0  | im_buffer[-1111111104]_i_1_n_0  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | write/data_disp[7]_i_1_n_0      |                                 |                5 |              8 |         1.60 |
+|  clk_IBUF_BUFG | b[7]_i_2_n_0                    | b[7]_i_1_n_0                    |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | im_buffer[10]_i_1_n_0           |                                 |                3 |             11 |         3.67 |
+|  clk_IBUF_BUFG | FSM_onehot_state[13]_i_1_n_0    |                                 |                9 |             14 |         1.56 |
+|  clk_IBUF_BUFG | read_addr[16]_i_2_n_0           | read_addr[16]_i_1_n_0           |                5 |             17 |         3.40 |
+|  clk_IBUF_BUFG | write_data[7]_i_2_n_0           | write_addr[18]_i_1_n_0          |                6 |             19 |         3.17 |
+|  clk_IBUF_BUFG | n[0]_i_1_n_0                    |                                 |                5 |             19 |         3.80 |
+|  next__0       |                                 |                                 |                5 |             19 |         3.80 |
+|  clk_IBUF_BUFG | tx1_out                         | clk_count_TX[30]_i_1_n_0        |                6 |             31 |         5.17 |
+|  clk_IBUF_BUFG | bit_index[31]_i_2_n_0           | bit_index[31]_i_1_n_0           |                9 |             32 |         3.56 |
+|  clk_IBUF_BUFG | m[0]_i_1_n_0                    |                                 |                8 |             32 |         4.00 |
+|  clk_IBUF_BUFG |                                 |                                 |               33 |             54 |         1.64 |
++----------------+---------------------------------+---------------------------------+------------------+----------------+--------------+
+
+

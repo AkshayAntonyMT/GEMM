@@ -1,0 +1,36 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Vivado/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L blk_mem_gen_v8_4_11 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot sim_behav xil_defaultlib.sim xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 19 differs from formal bit length 18 for port 'write_addr' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:81]
+WARNING: [VRFC 10-3091] actual bit length 11 differs from formal bit length 18 for port 'write_data' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:82]
+WARNING: [VRFC 10-3091] actual bit length 19 differs from formal bit length 18 for port 'disp_addr' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:84]
+WARNING: [VRFC 10-3091] actual bit length 18 differs from formal bit length 16 for port 'addra' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:42]
+WARNING: [VRFC 10-3091] actual bit length 18 differs from formal bit length 8 for port 'dina' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:43]
+WARNING: [VRFC 10-3091] actual bit length 18 differs from formal bit length 16 for port 'addrb' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:45]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_output_stage...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_output_stage...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_softecc_outp...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_mem_module(C...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11(C_FAMILY="sp...
+Compiling module xil_defaultlib.BRAM_A
+Compiling module xil_defaultlib.read_bram
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_output_stage...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_output_stage...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_softecc_outp...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11_mem_module(C...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_axi_regs_fwd_v8_4(C_DATA...
+Compiling module blk_mem_gen_v8_4_11.blk_mem_gen_v8_4_11(C_FAMILY="sp...
+Compiling module xil_defaultlib.BRAM_C
+Compiling module xil_defaultlib.write_bram
+Compiling module xil_defaultlib.gemm
+Compiling module xil_defaultlib.sim
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot sim_behav

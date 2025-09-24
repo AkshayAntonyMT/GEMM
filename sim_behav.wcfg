@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="sim_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="sim" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="520.500000001 ms"></ZoomEndTime>
+      <Cursor1Time time="150.001000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="155"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="17" />
+   <wvobject fp_name="/sim/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/start_all" type="logic">
+      <obj_property name="ElementShortName">start_all</obj_property>
+      <obj_property name="ObjectShortName">start_all</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/write_data" type="array">
+      <obj_property name="ElementShortName">write_data[10:0]</obj_property>
+      <obj_property name="ObjectShortName">write_data[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/idli" type="logic">
+      <obj_property name="ElementShortName">idli</obj_property>
+      <obj_property name="ObjectShortName">idli</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/finish" type="logic">
+      <obj_property name="ElementShortName">finish</obj_property>
+      <obj_property name="ObjectShortName">finish</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/a" type="array">
+      <obj_property name="ElementShortName">a[10:0]</obj_property>
+      <obj_property name="ObjectShortName">a[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/b" type="array">
+      <obj_property name="ElementShortName">b[10:0]</obj_property>
+      <obj_property name="ObjectShortName">b[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/c" type="array">
+      <obj_property name="ElementShortName">c[10:0]</obj_property>
+      <obj_property name="ObjectShortName">c[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/d" type="array">
+      <obj_property name="ElementShortName">d[10:0]</obj_property>
+      <obj_property name="ObjectShortName">d[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/e" type="array">
+      <obj_property name="ElementShortName">e[10:0]</obj_property>
+      <obj_property name="ObjectShortName">e[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/f" type="array">
+      <obj_property name="ElementShortName">f[10:0]</obj_property>
+      <obj_property name="ObjectShortName">f[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/g" type="array">
+      <obj_property name="ElementShortName">g[10:0]</obj_property>
+      <obj_property name="ObjectShortName">g[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/h" type="array">
+      <obj_property name="ElementShortName">h[10:0]</obj_property>
+      <obj_property name="ObjectShortName">h[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/i" type="array">
+      <obj_property name="ElementShortName">i[10:0]</obj_property>
+      <obj_property name="ObjectShortName">i[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/im_buffer" type="array">
+      <obj_property name="ElementShortName">im_buffer[10:0]</obj_property>
+      <obj_property name="ObjectShortName">im_buffer[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/write_addr" type="array">
+      <obj_property name="ElementShortName">write_addr[18:0]</obj_property>
+      <obj_property name="ObjectShortName">write_addr[18:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/sim/fd" type="array">
+      <obj_property name="ElementShortName">fd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fd[31:0]</obj_property>
+   </wvobject>
+</wave_config>

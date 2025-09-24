@@ -1,0 +1,360 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Sep 24 15:17:05 2025
+# Process ID         : 30876
+# Current directory  : C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1
+# Command line       : vivado.exe -log gemm.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source gemm.tcl
+# Log file           : C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1/gemm.vds
+# Journal file       : C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1\vivado.jou
+# Running On         : AKSHAY
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 7 7435HS                             
+# CPU Frequency      : 3094 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16987 MB
+# Swap memory        : 7319 MB
+# Total Virtual      : 24307 MB
+# Available Virtual  : 3484 MB
+#-----------------------------------------------------------
+source gemm.tcl -notrace
+create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 606.051 ; gain = 211.879
+Command: read_checkpoint -auto_incremental -incremental C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/utils_1/imports/synth_1/gemm.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/utils_1/imports/synth_1/gemm.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top gemm -part xc7s50csga324-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-2
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 33776
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1280.223 ; gain = 493.672
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'gemm' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:23]
+INFO: [Synth 8-6157] synthesizing module 'read_bram' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/read_bram.v:45]
+INFO: [Synth 8-6157] synthesizing module 'BRAM_A' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1/.Xil/Vivado-30876-AKSHAY/realtime/BRAM_A_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'BRAM_A' (0#1) [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1/.Xil/Vivado-30876-AKSHAY/realtime/BRAM_A_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'read_bram' (0#1) [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/read_bram.v:45]
+INFO: [Synth 8-6157] synthesizing module 'write_bram' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:23]
+INFO: [Synth 8-6157] synthesizing module 'BRAM_C' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1/.Xil/Vivado-30876-AKSHAY/realtime/BRAM_C_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'BRAM_C' (0#1) [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1/.Xil/Vivado-30876-AKSHAY/realtime/BRAM_C_stub.v:6]
+WARNING: [Synth 8-689] width (18) of port connection 'addra' does not match port width (16) of module 'BRAM_C' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:42]
+WARNING: [Synth 8-689] width (18) of port connection 'dina' does not match port width (8) of module 'BRAM_C' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:43]
+WARNING: [Synth 8-689] width (18) of port connection 'addrb' does not match port width (16) of module 'BRAM_C' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'write_bram' (0#1) [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:23]
+WARNING: [Synth 8-689] width (19) of port connection 'write_addr' does not match port width (18) of module 'write_bram' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:81]
+WARNING: [Synth 8-689] width (11) of port connection 'write_data' does not match port width (18) of module 'write_bram' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:82]
+WARNING: [Synth 8-689] width (19) of port connection 'disp_addr' does not match port width (18) of module 'write_bram' [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:84]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:246]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:108]
+INFO: [Synth 8-6155] done synthesizing module 'gemm' (0#1) [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:23]
+WARNING: [Synth 8-6014] Unused sequential element d_reg was removed.  [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:150]
+WARNING: [Synth 8-6014] Unused sequential element e_reg was removed.  [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:161]
+WARNING: [Synth 8-6014] Unused sequential element f_reg was removed.  [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/gemm.v:172]
+WARNING: [Synth 8-7129] Port write_addr[17] in module write_bram is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write_addr[16] in module write_bram is either unconnected or has no load
+WARNING: [Synth 8-7129] Port disp_addr[17] in module write_bram is either unconnected or has no load
+WARNING: [Synth 8-7129] Port disp_addr[16] in module write_bram is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1395.426 ; gain = 608.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1395.426 ; gain = 608.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1395.426 ; gain = 608.875
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1395.426 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.gen/sources_1/ip/BRAM_A/BRAM_A/BRAM_A_in_context.xdc] for cell 'read/r1'
+Finished Parsing XDC File [c:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.gen/sources_1/ip/BRAM_A/BRAM_A/BRAM_A_in_context.xdc] for cell 'read/r1'
+Parsing XDC File [c:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.gen/sources_1/ip/BRAM_C/BRAM_C/BRAM_C_in_context.xdc] for cell 'write/w1'
+Finished Parsing XDC File [c:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.gen/sources_1/ip/BRAM_C/BRAM_C/BRAM_C_in_context.xdc] for cell 'write/w1'
+Parsing XDC File [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/constrs_1/new/constr.xdc]
+Finished Parsing XDC File [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/constrs_1/new/constr.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/constrs_1/new/constr.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/gemm_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/gemm_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1440.426 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1440.426 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1440.426 ; gain = 653.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1440.426 ; gain = 653.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1440.426 ; gain = 653.875
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'gemm'
+INFO: [Synth 8-802] inferred FSM for state register 'state_TX_reg' in module 'gemm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  IDLETX |                               00 |                            01111
+                   START |                               01 |                            10000
+                    DATA |                               10 |                            10001
+                 STOP_TX |                               11 |                            10010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_TX_reg' using encoding 'sequential' in module 'gemm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  READ_1 |                   00000000000001 |                             0000
+                  READ_2 |                   00000000000010 |                             0001
+                  READ_3 |                   00000000000100 |                             0010
+                  READ_4 |                   00000000001000 |                             0011
+                  READ_5 |                   00000000010000 |                             0100
+                  READ_6 |                   00000000100000 |                             0101
+                  READ_7 |                   00000001000000 |                             0110
+                  READ_8 |                   00000010000000 |                             0111
+                  READ_9 |                   00000100000000 |                             1000
+                     MAC |                   00001000000000 |                             1001
+                    LOOP |                   00010000000000 |                             1010
+                    IDLE |                   00100000000000 |                             1011
+                    UART |                   01000000000000 |                             1100
+                    STOP |                   10000000000000 |                             1101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'gemm'
+WARNING: [Synth 8-12595] Onehot encoded FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1440.426 ; gain = 653.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   31 Bit       Adders := 1     
+	   2 Input   19 Bit       Adders := 1     
+	   2 Input   17 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	               31 Bit    Registers := 1     
+	               19 Bit    Registers := 2     
+	               18 Bit    Registers := 2     
+	               17 Bit    Registers := 1     
+	               11 Bit    Registers := 5     
+	                8 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input   31 Bit        Muxes := 1     
+	   4 Input   31 Bit        Muxes := 1     
+	  14 Input   19 Bit        Muxes := 2     
+	  14 Input   17 Bit        Muxes := 1     
+	  14 Input   14 Bit        Muxes := 1     
+	   2 Input   14 Bit        Muxes := 1     
+	   2 Input   11 Bit        Muxes := 2     
+	  14 Input   11 Bit        Muxes := 8     
+	   2 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 5     
+	  14 Input    1 Bit        Muxes := 16    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3936] Found unconnected internal register 'write/dina_reg' and it is trimmed from '18' to '8' bits. [C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.srcs/sources_1/new/write__bram.v:43]
+DSP Report: Generating DSP base2, operation Mode is: (D+(A:0x3fffffff))*(B:0x102).
+DSP Report: operator base2 is absorbed into DSP base2.
+DSP Report: operator base3 is absorbed into DSP base2.
+DSP Report: Generating DSP base0, operation Mode is: PCIN+A:B+(C:0xffffffffffff).
+DSP Report: operator base0 is absorbed into DSP base0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1461.164 ; gain = 674.613
+---------------------------------------------------------------------------------
+ Sort Area is  base2_0 : 0 0 : 417 528 : Used 1 time 0
+ Sort Area is  base2_0 : 0 1 : 111 528 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping                  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|gemm        | (D+(A:0x3fffffff))*(B:0x102) | 1      | 10     | -      | 19     | 29     | 0    | 0    | -    | 0    | 0     | 0    | 0    | 
+|gemm        | PCIN+A:B+(C:0xffffffffffff)  | 1      | 18     | 1      | -      | -1     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++------------+------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1653.035 ; gain = 866.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1653.707 ; gain = 867.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1682.328 ; gain = 895.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|gemm        | D+A*B         | 30     | 9      | -      | 25     | 0      | 0    | 0    | -    | 0    | 0     | 0    | 0    | 
+|gemm        | (PCIN+A:B+C)' | 30     | 18     | -      | -      | 19     | 0    | 0    | -    | -    | -     | 0    | 1    | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |BRAM_A        |         1|
+|2     |BRAM_C        |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BRAM_A  |     1|
+|2     |BRAM_C  |     1|
+|3     |BUFG    |     1|
+|4     |CARRY4  |    60|
+|5     |DSP48E1 |     2|
+|7     |LUT1    |     5|
+|8     |LUT2    |   105|
+|9     |LUT3    |    36|
+|10    |LUT4    |    27|
+|11    |LUT5    |    38|
+|12    |LUT6    |    40|
+|13    |FDRE    |   284|
+|14    |IBUF    |     2|
+|15    |OBUF    |     3|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:31 ; elapsed = 00:00:43 . Memory (MB): peak = 1898.566 ; gain = 1067.016
+Synthesis Optimization Complete : Time (s): cpu = 00:00:43 ; elapsed = 00:00:46 . Memory (MB): peak = 1898.566 ; gain = 1112.016
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1907.762 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 62 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1911.434 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 83ceb032
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 16 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:48 ; elapsed = 00:00:54 . Memory (MB): peak = 1911.434 ; gain = 1295.266
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1911.434 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/aksha/OneDrive/Desktop/Vivado/GEMM/GEMM.runs/synth_1/gemm.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file gemm_utilization_synth.rpt -pb gemm_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Sep 24 15:18:16 2025...

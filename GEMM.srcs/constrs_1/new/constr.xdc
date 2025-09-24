@@ -1,0 +1,11 @@
+set_property IOSTANDARD LVCMOS33 [get_ports clk]
+set_property PACKAGE_PIN F14 [get_ports clk]
+set_property PACKAGE_PIN A4 [get_ports finish]
+set_property IOSTANDARD LVCMOS33 [get_ports finish]
+set_property IOSTANDARD LVCMOS33 [get_ports start_all]
+set_property IOSTANDARD LVCMOS33 [get_ports tx]
+set_property PACKAGE_PIN K1 [get_ports start_all]
+set_property PACKAGE_PIN U11 [get_ports tx]
+
+set_property PACKAGE_PIN B4 [get_ports idli]
+set_property IOSTANDARD LVCMOS33 [get_ports idli]
